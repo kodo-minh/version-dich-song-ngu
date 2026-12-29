@@ -1,4 +1,4 @@
-/* Trang ôn từ trên điện thoại (v14.5.1): dùng notes.css của trang Sổ tay, ở đây chỉ chỉnh cho màn hình nhỏ và cảm ứng */
+/* Trang ôn từ trên điện thoại (v14.6): dùng notes.css của trang Sổ tay, ở đây chỉ chỉnh cho màn hình nhỏ và cảm ứng */
 html { -webkit-text-size-adjust: 100%; }
 body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
 button, a, #card { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
