@@ -1,0 +1,26 @@
+/* Trang ôn từ trên điện thoại (v14.5.1): dùng notes.css của trang Sổ tay, ở đây chỉ chỉnh cho màn hình nhỏ và cảm ứng */
+html { -webkit-text-size-adjust: 100%; }
+body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+button, a, #card { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+main { max-width: 640px; padding: 20px 16px 32px; }
+h1 { font-size: 22px; }
+#about ul { padding-left: 20px; }
+#about li { margin-bottom: 6px; }
+#login { width: 100%; min-height: 48px; margin-top: 8px; border: 0; border-radius: 10px; background: var(--acc); color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+input { font-size: 16px !important; } /* nhỏ hơn 16px thì iPhone tự phóng to trang khi bấm vào ô */
+#err { padding: 10px 14px; border: 1px solid var(--hv); border-radius: 10px; color: var(--hv); overflow-wrap: anywhere; }
+#go .main { width: 100%; min-height: 52px; border-radius: 10px; }
+.bar { padding-top: 14px; }
+footer { margin-top: 24px; padding-top: 14px; border-top: 1px solid var(--line); }
+footer .line button, footer .line a { min-height: 40px; display: inline-flex; align-items: center; font-size: 14px; }
+footer .hint a, article a { color: var(--acc); }
+.item .vi2 { margin: 4px 0; font-weight: 600; overflow-wrap: anywhere; }
+/* Thẻ chiếm trọn màn hình, hai nút chấm nằm sẵn ở đáy trong tầm ngón cái */
+#review:not([hidden]) { display: flex; flex-direction: column; min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom)); padding: 14px 16px; }
+#card { flex: 1; min-height: 0; padding: 22px 18px; }
+.rtop button { min-height: 40px; }
+#rFlip button, #rGrade button { min-height: 60px; font-size: 17px; }
+#rFlip, #rGrade { position: sticky; bottom: 0; padding: 12px 0 4px; margin-top: 0; background: var(--bg); }
+@media (hover: none) { #review small { display: none; } } /* máy cảm ứng: bỏ lời nhắc phím tắt */
+article { max-width: 640px; margin: 0 auto; padding: 20px 16px 40px; }
+article h2 { margin: 24px 0 6px; font-size: 18px; }

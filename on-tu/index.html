@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Sổ tay thuật ngữ: ôn từ</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Ôn từ vựng đã lưu trong Sổ tay thuật ngữ bằng thẻ lật, đồng bộ qua file Google Sheets của bạn.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://www.googleapis.com https://sheets.googleapis.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#f5f5f8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#101218" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-title" content="Ôn từ">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="icon" href="icon.png">
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="stylesheet" href="../notes.css">
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <main>
+    <h1>Sổ tay thuật ngữ <span id="count"></span></h1>
+    <section id="about" hidden>
+      <p>Trang này giúp bạn ôn các từ đã lưu bằng extension "Dịch trang và phụ đề song ngữ":</p>
+      <ul>
+        <li>Lật thẻ để xem phiên âm, nghĩa và câu ví dụ, rồi chọn <b>Nhớ</b> hoặc <b>Quên</b>. Từ hay quên hiện lại sớm hơn.</li>
+        <li>Từ và lịch ôn nằm trong file Google Sheets "Sổ tay thuật ngữ" ở Google Drive của bạn, dùng chung với máy tính.</li>
+        <li>Mất mạng vẫn ôn được, có mạng thì tự ghi lại.</li>
+      </ul>
+      <p>Trang cần đăng nhập Google để đọc và ghi đúng file đó. Trang không xem được file nào khác trong Drive.</p>
+      <div id="cBox" hidden>
+        <p class="hint">Cách dễ nhất: trên máy tính, mở Sổ tay thuật ngữ, bấm <b>Ôn trên điện thoại</b> rồi quét mã QR. Hoặc dán Client ID vào đây:</p>
+        <div class="line"><input id="cId" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="….apps.googleusercontent.com" aria-label="Client ID"></div>
+      </div>
+      <button id="login" type="button">Đăng nhập Google</button>
+    </section>
+    <p id="err" role="alert" hidden></p>
+    <div id="go" class="line" hidden><button id="rStart" type="button" class="main"></button><span id="rInfo" class="hint"></span></div>
+    <section id="book" hidden>
+      <div class="bar"><input id="q" type="search" placeholder="Tìm từ, nghĩa hoặc câu…" autocomplete="off"></div>
+      <div id="list"></div>
+      <button id="more" type="button" hidden>Hiện thêm</button>
+      <p id="empty" hidden></p>
+    </section>
+    <footer>
+      <p id="state" class="hint"></p>
+      <div id="tools" class="line" hidden>
+        <button id="again" type="button" hidden>Đăng nhập lại</button>
+        <button id="now" type="button">Đồng bộ ngay</button>
+        <a id="sheet" target="_blank" rel="noopener noreferrer">Mở Google Sheets</a>
+        <button id="out" type="button">Đăng xuất</button>
+      </div>
+      <p class="hint"><a href="privacy.html">Chính sách quyền riêng tư</a></p>
+    </footer>
+  </main>
+  <section id="review" hidden>
+    <div class="rtop"><button id="rExit" type="button">← Về sổ</button><span id="rCount"></span><button id="rUndo" type="button" disabled>Chấm lại</button></div>
+    <div id="rBar"><i></i></div>
+    <div id="card"></div>
+    <div id="rFlip"><button id="rShow" type="button" class="main">Lật thẻ<small>Phím cách</small></button></div>
+    <div id="rGrade" hidden><button id="rNo" type="button">Quên<small>Phím 1 hoặc ←</small></button><button id="rYes" type="button">Nhớ<small>Phím 2 hoặc →</small></button></div>
+  </section>
+  <div id="toast" hidden><span></span><button type="button">Hoàn tác</button></div>
+  <script src="../lib/notes.js"></script>
+  <script src="../lib/notesync.js"></script>
+  <script src="../lib/noteui.js"></script>
+  <script src="app.js"></script>
+  <script src="../notes-review.js"></script>
+</body>
+</html>
