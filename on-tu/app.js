@@ -1,4 +1,4 @@
-// Trang ôn từ trên điện thoại (v14.5.1). Chạy hoàn toàn trong trình duyệt: đọc và ghi thẳng file Google Sheets của người dùng,
+// Trang ôn từ trên điện thoại (v14.6). Chạy hoàn toàn trong trình duyệt: đọc và ghi thẳng file Google Sheets của người dùng,
 // cùng cách trộn với extension (lib/notesync.js). Bản sao trên máy nằm trong localStorage nên mất mạng vẫn ôn được.
 (() => {
   'use strict';
