@@ -1,4 +1,4 @@
-// Giữ một bản của trang ôn từ để mở được khi mất mạng (v14.5.1). Có mạng thì luôn lấy bản mới. Không đụng tới dữ liệu Google.
+// Giữ một bản của trang ôn từ để mở được khi mất mạng (v14.6). Có mạng thì luôn lấy bản mới. Không đụng tới dữ liệu Google.
 const NAME = 'ontu-1';
 const FILES = ['./', 'app.css', 'app.js', 'icon.png', 'app.webmanifest', 'privacy.html', '../notes.css', '../notes-review.js', '../lib/notes.js', '../lib/notesync.js', '../lib/noteui.js'];
 self.addEventListener('install', (e) => { self.skipWaiting(); e.waitUntil(caches.open(NAME).then((c) => c.addAll(FILES))); });
